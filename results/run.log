@@ -1,0 +1,6 @@
+train 52900 val 6900 chal overlap 0
+/home/sandbox/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+0 {'seed': 0, 'best_iter': 248, 'test_auc': 0.9945386677490853, 'thr@0.01': 0.8298459486872034, 'test_fpr@0.01': 0.010505129841441264, 'test_tpr@0.01': 0.8962185680465801, 'challenge_recall@0.01': 0.3692794932699921, 'thr@0.001': 0.9788578708155563, 'test_fpr@0.001': 0.0008345196603014089, 'test_tpr@0.001': 0.7922451852325805, 'challenge_recall@0.001': 0.16262866191607284, 'challenge_mean_score': 0.5256460023635673}
+/home/sandbox/.local/lib/python3.10/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "EMBER2024 Challenge-Set Gap: how much does a static PE malware classifier miss?"
+message: "If you use this code or these results, please cite this work."
+type: software
+authors:
+  - given-names: Fouad
+    family-names: Beh Taher
+    affiliation: Arab Open University, Egypt
+year: 2026
+license: MIT
+repository-code: https://github.com/fouadbehtaher/ember2024-challenge-gap
