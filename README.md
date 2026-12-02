@@ -12,7 +12,7 @@ The challenge files are also cleanly separable from ordinary malware by a
 second classifier (AUC 0.9956), i.e. the gap is a property of the data, not
 label noise.
 
-Author: **Fouad Beh Taher** (Arab Open University, Egypt)
+Author: **Fouad Taher** (Arab Open University, Egypt)
 
 ## What is here
 

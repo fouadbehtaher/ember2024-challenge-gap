@@ -4,7 +4,7 @@ message: "If you use this code or these results, please cite this work."
 type: software
 authors:
   - given-names: Fouad
-    family-names: Beh Taher
+    family-names: Taher
     affiliation: Arab Open University, Egypt
 year: 2026
 license: MIT
